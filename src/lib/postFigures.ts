@@ -5,6 +5,8 @@
 // like a sentence, e.g. "Smog over the Bangkok in March 2023".
 // The side (left/right) is picked "randomly" from the picture's file name, so
 // it looks varied but stays the same every time the site is built.
+// A post can choose the side itself with a title after the picture address:
+//   ![Alt text](/images/photo.jpg "right")   or   "left"
 
 import { getImageSize } from './imageSize';
 
@@ -47,15 +49,16 @@ export function addFigures(html: string): string {
     out += html.slice(pos, start);
     pos = start + match[0].length;
 
-    const picture = improveImg(match[1], count++ === 0);
+    const picture = improveImg(match[1].replace(/\s*title="(?:left|right)"/, ''), count++ === 0);
     const src = picture.match(/src="([^"]*)"/)?.[1] ?? '';
+    const chosen = match[1].match(/title="(left|right)"/)?.[1] as 'left' | 'right' | undefined;
     let caption = '';
     const next = html.slice(pos).match(NEXT_PARAGRAPH);
     if (next && isCaption(next[1])) {
       caption = `<figcaption>${next[1].trim()}</figcaption>`;
       pos += next[0].length;
     }
-    out += `<figure class="post-figure float-${side(src)}">${picture}${caption}</figure>`;
+    out += `<figure class="post-figure float-${chosen ?? side(src)}">${picture}${caption}</figure>`;
   }
   return out + html.slice(pos);
 }

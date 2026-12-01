@@ -8,6 +8,10 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+## Blog posts
+
+When adding or updating a blog post, follow [NEW-POST-GUIDE.md](NEW-POST-GUIDE.md): front matter (seoTitle ≤ 60, description ≤ 155), question-style `##` headings, image compression/alt text/captions, internal links with trailing slashes, then build and check on desktop and mobile.
+
 ## Documentation
 
 Full documentation: https://docs.astro.build

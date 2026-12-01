@@ -210,13 +210,14 @@ const structuredData = {
 
   .content :global(.float-left) {
     float: left;
-    clear: left;
+    /* Never two pictures side by side, which would squeeze the text between them */
+    clear: both;
     margin-right: 32px;
   }
 
   .content :global(.float-right) {
     float: right;
-    clear: right;
+    clear: both;
     margin-left: 32px;
   }
 

@@ -139,9 +139,9 @@ const structuredData = {
       aspect-ratio: 16 / 9;
     }
 
-    /* Justified text leaves big gaps between words on narrow screens */
+    /* Justified on phones too; hyphenating long words keeps the gaps between words small */
     .card .excerpt {
-      text-align: left;
+      hyphens: auto;
     }
   }
 

@@ -277,11 +277,11 @@ const structuredData = {
       margin: 0 auto;
     }
 
-    /* Justified text leaves big gaps between words on narrow screens */
+    /* Justified on phones too; hyphenating long words keeps the gaps between words small */
     .tagline,
     .about-content p,
     .blog-teaser-content p {
-      text-align: left;
+      hyphens: auto;
     }
 
     .tagline,

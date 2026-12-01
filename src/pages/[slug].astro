@@ -271,7 +271,8 @@ const structuredData = {
     .content :global(p),
     .content :global(li) {
       font-size: 16px;
-      text-align: left;
+      /* Justified on phones too; hyphenating long words keeps the gaps between words small */
+      hyphens: auto;
     }
 
     .back {

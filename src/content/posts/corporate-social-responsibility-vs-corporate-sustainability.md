@@ -1,5 +1,5 @@
 ---
-title: "Corporate Social Responsibility vs Corporate Sustainability"
+title: "Corporate social responsibility vs corporate sustainability"
 date: "2021-11-16"
 excerpt: "We hear these phrases all around recently. Businesses worldwide have started using sustainable development as their priority and a greater emphasis is put on this. Although, different reasons could be"
 seoTitle: "CSR vs Corporate Sustainability: What's the Difference?"

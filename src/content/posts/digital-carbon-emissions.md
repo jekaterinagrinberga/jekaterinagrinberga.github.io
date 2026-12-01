@@ -1,5 +1,5 @@
 ---
-title: "Digital Carbon Emissions"
+title: "Digital carbon emissions"
 date: "2022-01-30"
 excerpt: "After reading this article, you will most probably reconsider doing the following things: hitting Reply All button in your email keep subscribing for endless marketing emails store thousands of pictures"
 seoTitle: "Digital Carbon Footprint: Emissions From Email and Streaming"

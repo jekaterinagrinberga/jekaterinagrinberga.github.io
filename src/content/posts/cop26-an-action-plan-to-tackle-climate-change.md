@@ -1,5 +1,5 @@
 ---
-title: "COP26 - an action plan to tackle climate change"
+title: "COP26 – an action plan to tackle climate change"
 date: "2022-03-01"
 excerpt: "The 26th UN Climate Change Conference of the Parties (COP26) was held on 31 October - 13 November 2021 in Glasgow to bring countries together to accelerate action towards the"
 seoTitle: "COP26 Explained: Outcomes and Climate Action Plans"

@@ -1,5 +1,5 @@
 ---
-title: "Air Pollution"
+title: "Air pollution"
 date: "2023-03-21"
 excerpt: "I started an investigation about air pollution in a hospital in Bangkok, waiting for a chest X-Ray, suffocating because of intense coughing. It was my second week living in Bangkok,"
 seoTitle: "Air Pollution in Bangkok: Causes, Effects and Solutions"

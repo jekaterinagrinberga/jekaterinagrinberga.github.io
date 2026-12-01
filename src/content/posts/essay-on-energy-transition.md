@@ -1,5 +1,5 @@
 ---
-title: "Essay on Energy Transition"
+title: "Essay on energy transition"
 date: "2023-04-25"
 excerpt: "The world is undergoing an energy transition, a fundamental shift from fossil fuels to renewable energy sources. This transition is being driven by various factors, including concerns about climate change,"
 seoTitle: "Energy Transition: Ways to Decarbonize and Key Barriers"

@@ -1,5 +1,5 @@
 ---
-title: "Bhutan is the first carbon-negative country. The story of how the tiny Himalayan Kingdom became a benchmark for the whole world."
+title: "Bhutan, the first carbon-negative country: how a tiny Himalayan kingdom became a benchmark for the world"
 date: "2021-12-16"
 excerpt: "The Kingdom of Bhutan lies deep in the Himalayas, sandwiched between China and India. Many of you know that China and India are some of the biggest air polluters globally,"
 seoTitle: "Bhutan, the First Carbon-Negative Country: How It Did It"

@@ -27,7 +27,7 @@ featuredImage: "/images/descriptive-picture-name.jpg"
 
 | Setting | Rules |
 |---|---|
-| `title` | The heading readers see on the page. Can be longer and more personal. |
+| `title` | The heading readers see on the page. Can be longer and more personal. **Sentence case:** capitalise only the first word and names, e.g. "Sustainability for value creation", "Does ESG matter?". Use a dash "–", not a hyphen, between two parts, and no full stop at the end. |
 | `date` | Publishing date, written as `YYYY-MM-DD`. |
 | `seoTitle` | **Max 60 characters.** Put the main keyword near the start and make it specific. Example: "Green, Blue or Grey Hydrogen: Is Hydrogen Sustainable?" Don't add your name: Google shows the site name anyway. |
 | `description` | **Max 155 characters.** A complete sentence that says what the reader gets and repeats the main keyword naturally. |

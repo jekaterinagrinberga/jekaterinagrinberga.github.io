@@ -1,5 +1,5 @@
 ---
-title: "Sustainability in a desert - the UAE case-study"
+title: "Sustainability in a desert – the UAE case study"
 date: "2023-02-28"
 excerpt: "I got the inspiration for this blog post after my very recent visit to Dubai. I was flying from my home in Latvia to Southeast Asia with a connection in"
 seoTitle: "Sustainability in Dubai: Can a Desert City Be Liveable?"

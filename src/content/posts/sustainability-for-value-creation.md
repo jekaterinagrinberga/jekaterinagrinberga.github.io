@@ -1,5 +1,5 @@
 ---
-title: "Sustainability for Value Creation"
+title: "Sustainability for value creation"
 date: "2023-06-12"
 excerpt: "In recent years, sustainability has emerged as a critical aspect of business strategy, with companies increasingly recognizing its potential for value creation. Today, organizations are not only expected to generate"
 seoTitle: "How Sustainability Creates Business Value: McKinsey Insights"

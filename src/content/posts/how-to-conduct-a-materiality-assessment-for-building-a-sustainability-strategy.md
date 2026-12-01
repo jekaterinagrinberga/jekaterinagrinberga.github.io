@@ -1,5 +1,5 @@
 ---
-title: "How to Conduct a Materiality Assessment for Building a Sustainability Strategy"
+title: "How to conduct a materiality assessment for building a sustainability strategy"
 date: "2023-07-21"
 excerpt: "Organizations worldwide recognize the importance of integrating sustainability into their strategies in pursuing sustainable development. A key tool in this process is the materiality assessment, which helps identify the most"
 seoTitle: "How to Conduct a Materiality Assessment: Step-by-Step Guide"
